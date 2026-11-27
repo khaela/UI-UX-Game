@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: uiux-design-detective
+    runtime: docker
+    plan: free
+    healthCheckPath: /
